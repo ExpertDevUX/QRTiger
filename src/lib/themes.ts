@@ -1,0 +1,262 @@
+
+export type Theme = {
+    name: string;
+    displayName: string;
+    colors: {
+        primary: string;
+        background: string;
+        accent: string;
+        foreground: string;
+        card: string;
+        secondary: string;
+    };
+    cssVars: {
+        light: Record<string, string>;
+        dark: Record<string, string>;
+    }
+};
+
+export const THEMES: Theme[] = [
+    {
+        name: 'default',
+        displayName: 'Default',
+        colors: {
+            primary: 'hsl(25, 95%, 53%)',
+            background: 'hsl(0, 0%, 100%)',
+            accent: 'hsl(25, 95%, 53%)',
+            foreground: 'hsl(25, 95%, 53%)',
+            card: 'hsl(0, 0%, 100%)',
+            secondary: 'hsl(0, 0%, 96.1%)',
+        },
+        cssVars: {
+            light: {
+                '--background': '0 0% 100%',
+                '--foreground': '25 95% 53%',
+                '--card': '0 0% 100%',
+                '--card-foreground': '25 95% 53%',
+                '--popover': '0 0% 100%',
+                '--popover-foreground': '25 95% 53%',
+                '--primary': '25 95% 53%',
+                '--primary-foreground': '0 0% 100%',
+                '--secondary': '0 0% 96.1%',
+                '--secondary-foreground': '0 0% 9%',
+                '--muted': '0 0% 96.1%',
+                '--muted-foreground': '0 0% 45.1%',
+                '--accent': '25 95% 53%',
+                '--accent-foreground': '0 0% 100%',
+                '--destructive': '0 84.2% 60.2%',
+                '--border': '0 0% 89.8%',
+                '--input': '0 0% 89.8%',
+                '--ring': '25 95% 53%',
+                '--sidebar-background': '238 96% 18%',
+                '--sidebar-foreground': '220 13% 85%',
+                '--sidebar-accent': '238 80% 28%',
+            },
+            dark: {
+                '--background': '240 10% 3.9%',
+                '--foreground': '30 90% 70%',
+                '--card': '240 10% 3.9%',
+                '--card-foreground': '30 90% 70%',
+                '--popover': '240 10% 3.9%',
+                '--popover-foreground': '30 90% 70%',
+                '--primary': '25 95% 53%',
+                '--primary-foreground': '0 0% 0%',
+                '--secondary': '240 3.7% 15.9%',
+                '--secondary-foreground': '0 0% 98%',
+                '--muted': '240 3.7% 15.9%',
+                '--muted-foreground': '240 5% 64.9%',
+                '--accent': '25 95% 53%',
+                '--accent-foreground': '0 0% 0%',
+                '--destructive': '0 62.8% 30.6%',
+                '--border': '240 3.7% 15.9%',
+                '--input': '240 3.7% 15.9%',
+                '--ring': '25 95% 53%',
+                '--sidebar-background': '240 10% 3.9%',
+                '--sidebar-foreground': '30 90% 70%',
+                '--sidebar-accent': '240 3.7% 15.9%',
+            }
+        }
+    },
+    {
+        name: 'ocean',
+        displayName: 'Ocean',
+        colors: {
+            primary: 'hsl(222.2, 84%, 4.9%)',
+            background: 'hsl(210, 40%, 98%)',
+            accent: 'hsl(180, 80%, 45%)',
+            foreground: 'hsl(222.2, 47.4%, 11.2%)',
+            card: 'hsl(0, 0%, 100%)',
+            secondary: 'hsl(210, 40%, 96.1%)',
+        },
+        cssVars: {
+            light: {
+                '--background': '210 40% 98%',
+                '--foreground': '222.2 47.4% 11.2%',
+                '--card': '0 0% 100%',
+                '--card-foreground': '222.2 47.4% 11.2%',
+                '--popover': '0 0% 100%',
+                '--popover-foreground': '222.2 47.4% 11.2%',
+                '--primary': '222.2 84% 4.9%',
+                '--primary-foreground': '210 40% 98%',
+                '--secondary': '210 40% 96.1%',
+                '--secondary-foreground': '222.2 47.4% 11.2%',
+                '--muted': '210 40% 96.1%',
+                '--muted-foreground': '215.4 16.3% 46.9%',
+                '--accent': '180 80% 45%',
+                '--accent-foreground': '222.2 47.4% 11.2%',
+                '--destructive': '0 84.2% 60.2%',
+                '--border': '214.3 31.8% 91.4%',
+                '--input': '214.3 31.8% 91.4%',
+                '--ring': '222.2 84% 4.9%',
+                '--sidebar-background': '222.2 84% 4.9%',
+                '--sidebar-foreground': '210 40% 98%',
+                '--sidebar-accent': '216 34% 17%',
+            },
+            dark: {
+                '--background': '222.2 84% 4.9%',
+                '--foreground': '210 40% 98%',
+                '--card': '222.2 84% 4.9%',
+                '--card-foreground': '210 40% 98%',
+                '--popover': '222.2 84% 4.9%',
+                '--popover-foreground': '210 40% 98%',
+                '--primary': '210 40% 98%',
+                '--primary-foreground': '222.2 47.4% 11.2%',
+                '--secondary': '217.2 32.6% 17.5%',
+                '--secondary-foreground': '210 40% 98%',
+                '--muted': '217.2 32.6% 17.5%',
+                '--muted-foreground': '215 20.2% 65.1%',
+                '--accent': '180 80% 45%',
+                '--accent-foreground': '210 40% 98%',
+                '--destructive': '0 62.8% 30.6%',
+                '--border': '217.2 32.6% 17.5%',
+                '--input': '217.2 32.6% 17.5%',
+                '--ring': '180 80% 45%',
+                '--sidebar-background': '222.2 84% 4.9%',
+                '--sidebar-foreground': '210 40% 98%',
+                '--sidebar-accent': '217.2 32.6% 17.5%',
+            }
+        }
+    },
+    {
+        name: 'forest',
+        displayName: 'Forest',
+        colors: {
+            primary: 'hsl(142.1, 76.2%, 36.3%)',
+            background: 'hsl(150, 15%, 98%)',
+            accent: 'hsl(145, 63%, 40%)',
+            foreground: 'hsl(140, 25%, 15%)',
+            card: 'hsl(0, 0%, 100%)',
+            secondary: 'hsl(150, 10%, 95%)',
+        },
+        cssVars: {
+            light: {
+                '--background': '150 15% 98%',
+                '--foreground': '140 25% 15%',
+                '--card': '0 0% 100%',
+                '--card-foreground': '140 25% 15%',
+                '--popover': '0 0% 100%',
+                '--popover-foreground': '140 25% 15%',
+                '--primary': '142.1 76.2% 36.3%',
+                '--primary-foreground': '0 0% 100%',
+                '--secondary': '150 10% 95%',
+                '--secondary-foreground': '140 25% 15%',
+                '--muted': '150 10% 95%',
+                '--muted-foreground': '140 10% 45%',
+                '--accent': '145 63% 40%',
+                '--accent-foreground': '0 0% 100%',
+                '--destructive': '0 84.2% 60.2%',
+                '--border': '150 10% 90%',
+                '--input': '150 10% 90%',
+                '--ring': '142.1 76.2% 36.3%',
+                '--sidebar-background': '140 40% 10%',
+                '--sidebar-foreground': '140 10% 85%',
+                '--sidebar-accent': '140 30% 20%',
+            },
+            dark: {
+                '--background': '140 40% 10%',
+                '--foreground': '140 10% 85%',
+                '--card': '140 40% 10%',
+                '--card-foreground': '140 10% 85%',
+                '--popover': '140 40% 10%',
+                '--popover-foreground': '140 10% 85%',
+                '--primary': '142.1 76.2% 36.3%',
+                '--primary-foreground': '0 0% 100%',
+                '--secondary': '140 30% 20%',
+                '--secondary-foreground': '140 10% 85%',
+                '--muted': '140 30% 20%',
+                '--muted-foreground': '140 5% 64.9%',
+                '--accent': '145 63% 40%',
+                '--accent-foreground': '0 0% 100%',
+                '--destructive': '0 62.8% 30.6%',
+                '--border': '140 30% 20%',
+                '--input': '140 30% 20%',
+                '--ring': '142.1 76.2% 36.3%',
+                '--sidebar-background': '140 40% 10%',
+                '--sidebar-foreground': '140 10% 85%',
+                '--sidebar-accent': '140 30% 20%',
+            }
+        }
+    },
+     {
+        name: 'sunset',
+        displayName: 'Sunset',
+        colors: {
+            primary: 'hsl(24.6, 95%, 53.1%)',
+            background: 'hsl(30, 50%, 98%)',
+            accent: 'hsl(52, 96%, 62%)',
+            foreground: 'hsl(20, 20%, 20%)',
+            card: 'hsl(0, 0%, 100%)',
+            secondary: 'hsl(30, 30%, 95%)',
+        },
+        cssVars: {
+            light: {
+                '--background': '30 50% 98%',
+                '--foreground': '20 20% 20%',
+                '--card': '0 0% 100%',
+                '--card-foreground': '20 20% 20%',
+                '--popover': '0 0% 100%',
+                '--popover-foreground': '20 20% 20%',
+                '--primary': '24.6 95% 53.1%',
+                '--primary-foreground': '0 0% 100%',
+                '--secondary': '30 30% 95%',
+                '--secondary-foreground': '20 20% 20%',
+                '--muted': '30 30% 95%',
+                '--muted-foreground': '20 10% 45%',
+                '--accent': '52 96% 62%',
+                '--accent-foreground': '20 20% 20%',
+                '--destructive': '0 84.2% 60.2%',
+                '--border': '30 20% 90%',
+                '--input': '30 20% 90%',
+                '--ring': '24.6 95% 53.1%',
+                '--sidebar-background': '10 80% 20%',
+                '--sidebar-foreground': '30 30% 95%',
+                '--sidebar-accent': '10 70% 30%',
+            },
+            dark: {
+                '--background': '10 80% 10%',
+                '--foreground': '30 30% 95%',
+                '--card': '10 80% 10%',
+                '--card-foreground': '30 30% 95%',
+                '--popover': '10 80% 10%',
+                '--popover-foreground': '30 30% 95%',
+                '--primary': '24.6 95% 53.1%',
+                '--primary-foreground': '0 0% 100%',
+                '--secondary': '10 70% 20%',
+                '--secondary-foreground': '30 30% 95%',
+                '--muted': '10 70% 20%',
+                '--muted-foreground': '20 5% 64.9%',
+                '--accent': '52 96% 62%',
+                '--accent-foreground': '20 20% 20%',
+                '--destructive': '0 62.8% 30.6%',
+                '--border': '10 70% 20%',
+                '--input': '10 70% 20%',
+                '--ring': '24.6 95% 53.1%',
+                '--sidebar-background': '10 80% 10%',
+                '--sidebar-foreground': '30 30% 95%',
+                '--sidebar-accent': '10 70% 20%',
+            }
+        }
+    }
+];
+
+    

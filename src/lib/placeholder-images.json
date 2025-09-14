@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "qr-powerhouse-logo",
+      "description": "Logo for QR Powerhouse app",
+      "imageUrl": "https://picsum.photos/seed/logo/100/100",
+      "imageHint": "abstract logo"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User avatar for the navigation",
+      "imageUrl": "https://picsum.photos/seed/avatar1/40/40",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "dnd-image-placeholder",
+      "description": "Placeholder image for the drag and drop builder",
+      "imageUrl": "https://picsum.photos/seed/dnd1/600/400",
+      "imageHint": "nature landscape"
+    }
+  ]
+}
